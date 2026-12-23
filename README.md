@@ -20,7 +20,7 @@
 | pitch_data | Baseball Savant（Statcast） | 年度別・球種別の投球数や平均球速など |
 
 - 対象期間：2019年〜2025年レギュラーシーズン
-- 取得日：【データ取得日】
+- 取得日：2026年12月12日～18日
 - Baseball Reference、Baseball SavantからCSVをダウンロードして使用しています。
 
 ## 使用技術
@@ -43,7 +43,7 @@
 
 | ファイル | 内容 |
 |---|---|
-| 【分析用Notebook名】.ipynb | データの読み込み、DB登録、SQL抽出、集計・整形などの分析一式 |
+| jose_quijada_analysis.ipynb | データの読み込み、DB登録、SQL抽出、集計・整形などの分析一式 |
 | jose_quijada_data_reference.csv | Baseball Referenceから取得した年度別投手成績 |
 | savant_2019_jose_quijada(pitch type).csv 〜 savant_2025_jose_quijada(pitch type).csv | Baseball Savantから取得した年度別・球種別データ |
 | savant_jose_quijada.csv | Baseball Savantから取得した投球・打球関連データ |
