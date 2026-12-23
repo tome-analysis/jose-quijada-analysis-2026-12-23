@@ -2,7 +2,7 @@
 
 2019年から2025年までMLBでプレーしたホセ・キハダの投球内容を、データで読み解いた分析です。
 
-📝 解説記事（note）：【note記事のURL】
+📝 解説記事（note）：https://note.com/tome_baseball/n/n521e3be5f7cb
 
 ## 分析の問い
 
